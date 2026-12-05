@@ -1,2 +1,2 @@
 # python-fun-projects
-Creative Python mini projects using Turtle graphics
+Creative and fun Python mini projects using Turtle graphics
